@@ -10,3 +10,4 @@ Módulos da pesquisa
 Status
 
 Pesquisa em desenvolvimento.
+Todos os arquivos gerados podem ser consultados no link: https://drive.google.com/drive/folders/1jgRmFOxxNQ5N_C5yBa-Q5NC-_QJjgri6?usp=sharing
