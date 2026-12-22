@@ -6,6 +6,8 @@ Módulos da pesquisa
 
 - Módulo I — Levantamento e tratamento do corpus jornalístico.
 - Módulo II — Levantamento e tratamento de dados das redes sociais.
+- Módulo III - Tratamento, classificação e codificação.
+- Módulo IV - Gráficos e Tabelas
 
 Status
 
